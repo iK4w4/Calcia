@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon.png" width="120" alt="Calcia icon">
+</p>
+
 <h1 align="center">Calcia — Dental Clinic Management for Windows</h1>
 
 <p align="center">
